@@ -331,5 +331,5 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE) for de
 
 <div align="center">
   <strong>Built with ❤️ for Indian farmers — Smart India Hackathon 2026</strong><br/>
-  <em>AgriVyn Team · Problem Statement ID: 26180</em>
+  <em>BITZAPP Team · Problem Statement ID: 26180</em>
 </div>
